@@ -1,2 +1,176 @@
-# darkmatter-releases
-Binary-only proprietary release artifacts and checksums for Darkmatter (contains zero proprietary source code).
+<div align="center">
+
+<img src="./assets/darkmatter-hero.svg" alt="Darkmatter — Spatial Engineering Observability by DecapodLabs" width="100%" />
+
+<br />
+<br />
+
+[![Latest Release](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?style=for-the-badge&color=f05b37&labelColor=130e1c&label=Latest%20Release)](https://github.com/DecapodLabs/darkmatter-releases/releases/latest)
+[![Pre-Releases](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?include_prereleases&style=for-the-badge&color=ffc65b&labelColor=130e1c&label=RC%20Channel)](https://github.com/DecapodLabs/darkmatter-releases/releases)
+[![Homebrew Tap](https://img.shields.io/badge/Homebrew-decapodlabs%2Ftap-38bdf8?style=for-the-badge&labelColor=130e1c)](https://github.com/DecapodLabs/homebrew-tap)
+[![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-a78bfa?style=for-the-badge&labelColor=130e1c)](#local-first-by-default-cloud-when-you-choose)
+[![Cloud Observatory](https://img.shields.io/badge/Web-decapodlabs.ai%2Fdarkmatter-f05b37?style=for-the-badge&labelColor=130e1c)](https://decapodlabs.ai/darkmatter/)
+
+<br />
+
+**Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://decapodlabs.ai/darkmatter/).**
+
+[Quick Install](#-quick-install) &nbsp;·&nbsp;
+[Bundled Runtimes](#-whats-inside-every-bundle) &nbsp;·&nbsp;
+[Spatial Lenses](#-seven-lenses-one-governing-truth) &nbsp;·&nbsp;
+[Architecture](#-one-kernel-architecture) &nbsp;·&nbsp;
+[Verify Integrity](#-verify-release-integrity) &nbsp;·&nbsp;
+[Ecosystem](#-decapodlabs-ecosystem)
+
+</div>
+
+---
+
+## ⚡ Quick Install
+
+### macOS via Homebrew *(recommended)*
+
+```bash
+brew install decapodlabs/tap/darkmatter && darkmatter
+```
+
+Upgrade an existing installation:
+
+```bash
+brew update && brew upgrade decapodlabs/tap/darkmatter
+```
+
+Inspect bundled runtime provenance at any time:
+
+```bash
+darkmatter --version
+darkmatter components --json
+```
+
+### Direct Binary Download
+
+1. Grab the archive and `SHA256SUMS` from the [**Releases**](https://github.com/DecapodLabs/darkmatter-releases/releases) page.
+2. Verify the download before running:
+
+```bash
+shasum -a 256 -c SHA256SUMS --ignore-missing
+tar -xzf darkmatter_*_darwin_arm64.tar.gz
+./darkmatter --version
+```
+
+---
+
+## 📦 What's Inside Every Bundle
+
+Every Darkmatter release archive is a self-contained, reproducible package with cryptographically verified component provenance (`darkmatter.bundle.v1`) and `THIRD_PARTY_NOTICES.md`.
+
+| Component | Role | Verification |
+| :--- | :--- | :--- |
+| **`darkmatter`** | Local loopback spatial observatory & desktop host | Archive `SHA256SUMS` |
+| **`pincher`** | Governed agent execution host (`pincher.host.v1`) | Embedded manifest SHA-256 verified before execution |
+| **`amnion`** | Receipt-backed contextual interaction & projection client | Embedded manifest SHA-256 verified before execution |
+| **`decapod`** | Single-kernel governance & proof authority | Embedded manifest SHA-256 verified before execution |
+
+> **Zero ambient binary surprises:** Darkmatter verifies embedded component digests on extraction and never silently falls back to unverified binaries on your `PATH`.
+
+---
+
+## 🔭 Seven Lenses, One Governing Truth
+
+Darkmatter projects real repository-owned Decapod state and Git structure into one coherent analytical instrument — distinguishing **verified proof** from **claimed-only assertions**, **active custody** from **stale leases**, and **authoritative records** from **advisory memory**.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Manifold</h3>
+      Spatially continuous software architecture across six engineering strata, temporal perspectives (<code>accepted</code>, <code>emerging</code>, <code>proposed</code>), and causal edge inspection.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧬 Evolution</h3>
+      Semantic-zoom Evolution Canvas surfacing gravity wells, custody tethers, proof phases, and candidate-scoped verification capsules.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 Work</h3>
+      Empirical task board separating Open, Active Lease, Claimed / Blocked, and Verified Done states strictly from canonical records.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 Pulse</h3>
+      Ordered event stream, velocity readback, and sequence time-travel scrubber bound to repository-local event streams.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗺️ Topology</h3>
+      Accepted repository base, isolated worktree custody bindings, task dependency DAG, and required proof gates.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Proofs &amp; Context</h3>
+      Candidate-bound validation receipts alongside institutional memory — commitments, accepted decisions, obligations, and observations.
+    </td>
+  </tr>
+</table>
+
+Multi-repository **Horizon** mode aggregates posture across your workspace estate while preserving exact per-repository identity and isolation.
+
+---
+
+## 🏛️ One-Kernel Architecture
+
+<div align="center">
+  <img src="./assets/darkmatter-architecture.svg" alt="Darkmatter Single-Kernel Architecture: Humans Decide, Agents Execute, Decapod Adjudicates" width="100%" />
+</div>
+
+<br />
+
+- **Single kernel, zero competing policy engines:** Only [Decapod](https://github.com/DecapodLabs/decapod) adjudicates governance, custody, and proof. Darkmatter presents authoritative observations and routes real human decisions without ever conferring authority from UI state.
+- **Humans operate the software; agents operate Decapod:** You provide intent, judgment, and independently authenticated decisions. Agents handle session acquisition, workspace isolation, recovery, and proof execution.
+- **Repository-owned state:** Governing state lives with your repositories — never locked inside a proprietary UI cache.
+
+---
+
+## 🔒 Local-First by Default. Cloud When You Choose.
+
+- **Local-only out of the box:** Binds strictly to `127.0.0.1` loopback, reads local repositories without mutating them, and emits **zero telemetry, zero analytics, and zero third-party CDN requests**.
+- **Optional Cloud Observatory:** Access hosted read-only team observability and authenticated Cloud consent at [**decapodlabs.ai/darkmatter/**](https://decapodlabs.ai/darkmatter/) only when you explicitly opt in. Local repositories stay local unless you choose otherwise.
+
+---
+
+## 🔐 Verify Release Integrity
+
+This repository publishes **binary-only release artifacts, manifests, and checksums**. It intentionally contains **zero proprietary Darkmatter source code**.
+
+Every release includes:
+- Platform release archive(s) (`darkmatter_<version>_<os>_<arch>.tar.gz`)
+- `SHA256SUMS` covering every published archive
+- Bundled `THIRD_PARTY_NOTICES.md` and verifiable runtime manifest (`darkmatter components --json`)
+
+```bash
+# Verify downloaded tarball integrity
+shasum -a 256 -c SHA256SUMS --ignore-missing
+
+# Confirm bundled runtime hashes match upstream releases
+darkmatter components --json
+```
+
+> **Release channels:** Stable releases are tagged `vX.Y.Z` (tracked by [`DecapodLabs/homebrew-tap`](https://github.com/DecapodLabs/homebrew-tap)). Release candidates are tagged `vX.Y.Z-rc.N` as GitHub Pre-releases for independent qualification before promotion.
+
+---
+
+## 🦀 DecapodLabs Ecosystem
+
+| Project | Purpose |
+| :--- | :--- |
+| [**`DecapodLabs/decapod`**](https://github.com/DecapodLabs/decapod) | Open-source governance kernel — Intent, Custody, Trajectory, Proof |
+| [**`DecapodLabs/pincher`**](https://github.com/DecapodLabs/pincher) | Governed agent execution host (`pincher.host.v1`) |
+| [**`DecapodLabs/amnion`**](https://github.com/DecapodLabs/amnion) | Calm terminal projection & receipt-backed interaction client |
+| [**`DecapodLabs/dactyl`**](https://github.com/DecapodLabs/dactyl) | Deterministic local & hosted storage transport connector |
+| [**`DecapodLabs/homebrew-tap`**](https://github.com/DecapodLabs/homebrew-tap) | Official Homebrew tap (`brew install decapodlabs/tap/darkmatter`) |
+| [**`decapodlabs.ai/darkmatter/`**](https://decapodlabs.ai/darkmatter/) | Hosted Darkmatter Cloud web observatory |
+
+---
+
+<div align="center">
+  <sub>Darkmatter binaries are proprietary software by <strong>DecapodLabs</strong>. Open-source bundled components remain under their respective licenses (see <code>THIRD_PARTY_NOTICES.md</code> inside every archive).</sub>
+</div>
