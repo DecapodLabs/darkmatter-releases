@@ -15,6 +15,10 @@
 
 **Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://decapodlabs.ai/darkmatter/).**
 
+[![Watch Twelve Frames — an engineer inside the architecture of the film](https://decapodlabs.ai/assets/darkmatter-v5.0.0.webp)](https://decapodlabs.ai/#darkmatter-film)
+
+**[Watch Darkmatter v5.0.0 with sound](https://decapodlabs.ai/#darkmatter-film)** · [Open the interactive mesh](https://decapodlabs.ai/darkmatter/)
+
 [Quick Install](#-quick-install) &nbsp;·&nbsp;
 [Bundled Runtimes](#-whats-inside-every-bundle) &nbsp;·&nbsp;
 [Spatial Lenses](#-seven-lenses-one-governing-truth) &nbsp;·&nbsp;
