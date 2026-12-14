@@ -53,14 +53,23 @@ darkmatter components --json
 
 ### Direct Binary Download
 
-1. Grab the archive and `SHA256SUMS` from the [**Releases**](https://github.com/DecapodLabs/darkmatter-releases/releases) page.
+1. Grab the archive, `SHA256SUMS`, and `release-manifest.json` from the [**Releases**](https://github.com/DecapodLabs/darkmatter-releases/releases) page.
 2. Verify the download before running:
 
 ```bash
 shasum -a 256 -c SHA256SUMS --ignore-missing
 tar -xzf darkmatter_*_darwin_arm64.tar.gz
 ./darkmatter --version
+./darkmatter components --json
 ```
+
+### Platform Availability & Signing
+
+| Target | Status | Artifacts & Signing Notes |
+| :--- | :--- | :--- |
+| **macOS 14 (Sonoma)+ Apple Silicon (`darwin/arm64`)** | **Published & verified baseline** | Prebuilt archive (`darkmatter`, `Darkmatter.app`, `THIRD_PARTY_NOTICES.md`), `SHA256SUMS`, and `release-manifest.json`. Currently **ad-hoc signed** (not yet Developer ID signed or Apple notarized). |
+| **macOS Intel (`darwin/amd64`)** | **Not yet published** | Blocked on dedicated Intel macOS CI/release qualification. No placeholder checksums or unqualified archives are published. |
+| **Linux (`linux/amd64`, `linux/arm64`)** | **Not yet published** | Blocked on dedicated Linux CI/release qualification. No placeholder checksums or unqualified archives are published. |
 
 ---
 
@@ -75,7 +84,7 @@ Every Darkmatter release archive is a self-contained, reproducible package with 
 | **`amnion`** | Receipt-backed contextual interaction & projection client | Embedded manifest SHA-256 verified before execution |
 | **`decapod`** | Single-kernel governance & proof authority | Embedded manifest SHA-256 verified before execution |
 
-> **Zero ambient binary surprises:** Darkmatter verifies embedded component digests on extraction and never silently falls back to unverified binaries on your `PATH`.
+> **Bundled vs. globally installed commands:** Darkmatter extracts its version-pinned `pincher`, `amnion`, and `decapod` binaries into a version-keyed user cache after SHA-256 verification and never silently falls back to unverified binaries on your `PATH`. Installing Darkmatter does **not** install or overwrite standalone `decapod`, `pincher`, or `amnion` commands on your global `PATH`; each remains independently installable under its own MIT license, and external agent CLIs are qualified separately.
 
 ---
 
@@ -136,8 +145,8 @@ Multi-repository **Horizon** mode aggregates posture across your workspace estat
 
 ## 🔒 Local-First by Default. Cloud When You Choose.
 
-- **Local-only out of the box:** Binds strictly to `127.0.0.1` loopback, reads local repositories without mutating them, and emits **zero telemetry, zero analytics, and zero third-party CDN requests**.
-- **Optional Cloud Observatory:** Access hosted read-only team observability and authenticated Cloud consent at [**decapodlabs.ai/darkmatter/**](https://decapodlabs.ai/darkmatter/) only when you explicitly opt in. Local repositories stay local unless you choose otherwise.
+- **Local-only out of the box:** Requires no separate toolchain and no mandatory Cloud account, binds strictly to `127.0.0.1` loopback, reads local repositories without mutating them, and emits **zero telemetry, zero analytics, and zero third-party CDN requests**.
+- **Optional Cloud Observatory:** Access hosted read-only team observability and authenticated Cloud consent at [**decapodlabs.ai/darkmatter/**](https://decapodlabs.ai/darkmatter/) only when you explicitly opt in; hosted entitlements and external provider credentials are separate from local installation. Local repositories stay local unless you choose otherwise.
 
 ---
 
@@ -146,9 +155,10 @@ Multi-repository **Horizon** mode aggregates posture across your workspace estat
 This repository publishes **binary-only release artifacts, manifests, and checksums**. It intentionally contains **zero proprietary Darkmatter source code**.
 
 Every release includes:
-- Platform release archive(s) (`darkmatter_<version>_<os>_<arch>.tar.gz`)
+- Platform release archive(s) (`darkmatter_<version>_<os>_<arch>.tar.gz`) containing `darkmatter`, `Darkmatter.app`, and `THIRD_PARTY_NOTICES.md`
 - `SHA256SUMS` covering every published archive
-- Bundled `THIRD_PARTY_NOTICES.md` and verifiable runtime manifest (`darkmatter components --json`)
+- `release-manifest.json` (`darkmatter.release.v1`) recording the archive SHA-256, `bundle_manifest_digest`, and pinned component versions, commits, SHA-256 digests, and licenses
+- Embedded verifiable runtime manifest inspected via `darkmatter components --json` (`darkmatter.bundle.v1`)
 
 ```bash
 # Verify downloaded tarball integrity
