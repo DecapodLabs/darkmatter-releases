@@ -13,7 +13,7 @@
 
 <br />
 
-**Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://decapodlabs.ai/darkmatter/).**
+**Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://github.com/DecapodLabs/darkmatter).**
 
 [![Watch Twelve Frames — an engineer inside the architecture of the film](https://decapodlabs.ai/assets/darkmatter-v5.0.0.webp)](https://decapodlabs.ai/#darkmatter-film)
 
@@ -57,7 +57,7 @@ darkmatter components --json
 2. Verify the download before running:
 
 ```bash
-shasum -a 256 -c SHA256SUMS --ignore-missing
+shasum -a 256 -c SHA256SUMS
 tar -xzf darkmatter_*_darwin_arm64.tar.gz
 ./darkmatter --version
 ./darkmatter components --json
@@ -152,7 +152,7 @@ Multi-repository **Horizon** mode aggregates posture across your workspace estat
 
 ## 🔐 Verify Release Integrity
 
-This repository publishes **binary-only release artifacts, manifests, and checksums**. It intentionally contains **zero proprietary Darkmatter source code**.
+[Darkmatter](https://github.com/DecapodLabs/darkmatter) is the MIT-licensed client. For builds from the public repository, compare `source_commit_full` in `release-manifest.json` with the matching tag in the client repository. Older archives predate the public history. The tag in this distribution repository identifies the release documentation.
 
 Every release includes:
 - Platform release archive(s) (`darkmatter_<version>_<os>_<arch>.tar.gz`) containing `darkmatter`, `Darkmatter.app`, and `THIRD_PARTY_NOTICES.md`
@@ -162,7 +162,7 @@ Every release includes:
 
 ```bash
 # Verify downloaded tarball integrity
-shasum -a 256 -c SHA256SUMS --ignore-missing
+shasum -a 256 -c SHA256SUMS
 
 # Confirm bundled runtime hashes match upstream releases
 darkmatter components --json
@@ -186,5 +186,5 @@ darkmatter components --json
 ---
 
 <div align="center">
-  <sub>Darkmatter binaries are proprietary software by <strong>DecapodLabs</strong>. Open-source bundled components remain under their respective licenses (see <code>THIRD_PARTY_NOTICES.md</code> inside every archive).</sub>
+  <sub>The public client is MIT-licensed. For older binaries, consult the terms for that release. Open-source bundled components remain under their respective licenses (see <code>THIRD_PARTY_NOTICES.md</code> inside every archive).</sub>
 </div>
