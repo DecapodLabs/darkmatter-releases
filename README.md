@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/darkmatter-hero.svg" alt="Darkmatter — Spatial Engineering Observability by DecapodLabs" width="100%" />
+<img src="./assets/darkmatter-hero.png" alt="Darkmatter — Official Verified Releases by Decapod Labs" width="100%" />
 
 <br />
 <br />
 
-[![Latest Release](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?style=for-the-badge&color=f05b37&labelColor=130e1c&label=Latest%20Release)](https://github.com/DecapodLabs/darkmatter-releases/releases/latest)
-[![Pre-Releases](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?include_prereleases&style=for-the-badge&color=ffc65b&labelColor=130e1c&label=RC%20Channel)](https://github.com/DecapodLabs/darkmatter-releases/releases)
-[![Homebrew Tap](https://img.shields.io/badge/Homebrew-decapodlabs%2Ftap-38bdf8?style=for-the-badge&labelColor=130e1c)](https://github.com/DecapodLabs/homebrew-tap)
-[![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-a78bfa?style=for-the-badge&labelColor=130e1c)](#local-first-by-default-cloud-when-you-choose)
-[![Cloud Observatory](https://img.shields.io/badge/Web-decapodlabs.ai%2Fdarkmatter-f05b37?style=for-the-badge&labelColor=130e1c)](https://decapodlabs.ai/darkmatter/)
+[![Latest Release](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?style=for-the-badge&color=38bdf8&labelColor=09090b&label=Latest%20Release)](https://github.com/DecapodLabs/darkmatter-releases/releases/latest)
+[![Pre-Releases](https://img.shields.io/github/v/release/DecapodLabs/darkmatter-releases?include_prereleases&style=for-the-badge&color=27272a&labelColor=09090b&label=RC%20Channel)](https://github.com/DecapodLabs/darkmatter-releases/releases)
+[![Homebrew Tap](https://img.shields.io/badge/Homebrew-decapodlabs%2Ftap-38bdf8?style=for-the-badge&labelColor=09090b)](https://github.com/DecapodLabs/homebrew-tap)
+[![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-27272a?style=for-the-badge&labelColor=09090b)](#local-first-by-default-cloud-when-you-choose)
+[![Cloud Observatory](https://img.shields.io/badge/Web-decapodlabs.ai%2Fdarkmatter-f05b37?style=for-the-badge&labelColor=09090b)](https://decapodlabs.ai/darkmatter/)
 
 <br />
 
