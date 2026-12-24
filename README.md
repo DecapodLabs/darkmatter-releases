@@ -166,7 +166,12 @@ shasum -a 256 -c SHA256SUMS
 
 # Confirm bundled runtime hashes match upstream releases
 darkmatter components --json
+
+# Run reproducible local contextual-interaction qualification against synthetic fixtures (macOS arm64)
+python3 scripts/qualify-contextual-interaction.py --version 5.2.10
 ```
+
+Latest packaged qualification report (exact checksums, observed capabilities, and explicit limitations): [`qualifications/v5.2.10-contextual-interaction.md`](./qualifications/v5.2.10-contextual-interaction.md).
 
 > **Release channels:** Stable releases are tagged `vX.Y.Z` (tracked by [`DecapodLabs/homebrew-tap`](https://github.com/DecapodLabs/homebrew-tap)). Release candidates are tagged `vX.Y.Z-rc.N` as GitHub Pre-releases for independent qualification before promotion.
 
