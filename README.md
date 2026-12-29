@@ -147,6 +147,7 @@ Multi-repository **Horizon** mode aggregates posture across your workspace estat
 
 - **Local-only out of the box:** Requires no separate toolchain and no mandatory Cloud account, binds strictly to `127.0.0.1` loopback, reads local repositories without mutating them, and emits **zero telemetry, zero analytics, and zero third-party CDN requests**.
 - **Optional Cloud Observatory:** Access hosted read-only team observability and authenticated Cloud consent at [**decapodlabs.ai/darkmatter/**](https://decapodlabs.ai/darkmatter/) only when you explicitly opt in; hosted entitlements and external provider credentials are separate from local installation. Local repositories stay local unless you choose otherwise.
+- **The right to leave:** Changing AI providers should leave you able to inspect what changed, who recorded it, and which checks passed, and the same standard applies to leaving Darkmatter itself. Ordinary Git history, committed `.decapod/governance.json` records, and living specifications stay in your repository and remain readable with plain `git` and `jq` without Darkmatter. Provider chat transcripts, live agent sessions, uncommitted workspace edits, local credentials, and hosted-only history do not transfer automatically, and viewing a record never transfers write authority. Read [The right to leave](https://decapodlabs.ai/#right-to-leave), the [documentation guide](https://decapodlabs.ai/docs/#right-to-leave), and [hosted export and retention limits](https://decapodlabs.ai/trust/#procurement-data).
 
 ---
 
