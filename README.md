@@ -13,7 +13,7 @@
 
 <br />
 
-**Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://github.com/DecapodLabs/darkmatter).**
+**Official binary-only release distribution, verified component bundles, and SHA-256 checksums for [Darkmatter](https://decapodlabs.ai/darkmatter/) — Know your software.**
 
 [![Watch Twelve Frames — an engineer inside the architecture of the film](https://decapodlabs.ai/assets/darkmatter-v5.0.0.webp)](https://decapodlabs.ai/#darkmatter-film)
 
@@ -152,7 +152,7 @@ Multi-repository **Horizon** mode aggregates posture across your workspace estat
 
 ## 🔐 Verify Release Integrity
 
-[Darkmatter](https://github.com/DecapodLabs/darkmatter) is the MIT-licensed client. For builds from the public repository, compare `source_commit_full` in `release-manifest.json` with the matching tag in the client repository. Older archives predate the public history. The tag in this distribution repository identifies the release documentation.
+Verify every [Darkmatter](https://decapodlabs.ai/darkmatter/) binary release by checking `SHA256SUMS` against the downloaded archive, inspecting `release-manifest.json` (`darkmatter.release.v1`), and running `darkmatter components --json` to confirm bundled runtime digests.
 
 Every release includes:
 - Platform release archive(s) (`darkmatter_<version>_<os>_<arch>.tar.gz`) containing `darkmatter`, `Darkmatter.app`, and `THIRD_PARTY_NOTICES.md`
